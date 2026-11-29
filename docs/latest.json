@@ -1,6 +1,12 @@
 {
- "at": "2026-11-29T14:57:57.228Z",
- "fresh": [],
+ "at": "2026-11-29T15:54:40.856Z",
+ "fresh": [
+  {
+   "game": "Grand Theft Auto VI",
+   "name": "Panzer-Challenge",
+   "type": "bronze"
+  }
+ ],
  "rank": {
   "platz": 3,
   "von": 15,
@@ -8,9 +14,15 @@
  },
  "summary": {
   "tag": "2026-11-29",
-  "anzahl": 0,
-  "trophaeen": [],
-  "gtaProzent": 21,
+  "anzahl": 1,
+  "trophaeen": [
+   {
+    "game": "Grand Theft Auto VI",
+    "name": "Panzer-Challenge",
+    "type": "bronze"
+   }
+  ],
+  "gtaProzent": 22,
   "startProzent": 21,
   "rank": {
    "platz": 3,
