@@ -1,14 +1,14 @@
 {
- "at": "2026-12-02T16:27:58.527Z",
+ "at": "2026-12-02T19:10:07.462Z",
  "fresh": [
   {
    "game": "Grand Theft Auto VI",
-   "name": "Little Boxes",
+   "name": "Angebot & Nachfrage",
    "type": "bronze"
   },
   {
    "game": "Grand Theft Auto VI",
-   "name": "Kommt sofort, Bro",
+   "name": "Taten sagen mehr als Worte",
    "type": "bronze"
   }
  ],
@@ -19,8 +19,18 @@
  },
  "summary": {
   "tag": "2026-12-02",
-  "anzahl": 2,
+  "anzahl": 4,
   "trophaeen": [
+   {
+    "game": "Grand Theft Auto VI",
+    "name": "Angebot & Nachfrage",
+    "type": "bronze"
+   },
+   {
+    "game": "Grand Theft Auto VI",
+    "name": "Taten sagen mehr als Worte",
+    "type": "bronze"
+   },
    {
     "game": "Grand Theft Auto VI",
     "name": "Little Boxes",
@@ -32,7 +42,7 @@
     "type": "bronze"
    }
   ],
-  "gtaProzent": 25,
+  "gtaProzent": 28,
   "startProzent": 22,
   "rank": {
    "platz": 3,
