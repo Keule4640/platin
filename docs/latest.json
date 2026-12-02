@@ -1,6 +1,17 @@
 {
- "at": "2026-12-02T02:20:08.427Z",
- "fresh": [],
+ "at": "2026-12-02T16:27:58.527Z",
+ "fresh": [
+  {
+   "game": "Grand Theft Auto VI",
+   "name": "Little Boxes",
+   "type": "bronze"
+  },
+  {
+   "game": "Grand Theft Auto VI",
+   "name": "Kommt sofort, Bro",
+   "type": "bronze"
+  }
+ ],
  "rank": {
   "platz": 3,
   "von": 15,
@@ -8,9 +19,20 @@
  },
  "summary": {
   "tag": "2026-12-02",
-  "anzahl": 0,
-  "trophaeen": [],
-  "gtaProzent": 22,
+  "anzahl": 2,
+  "trophaeen": [
+   {
+    "game": "Grand Theft Auto VI",
+    "name": "Little Boxes",
+    "type": "bronze"
+   },
+   {
+    "game": "Grand Theft Auto VI",
+    "name": "Kommt sofort, Bro",
+    "type": "bronze"
+   }
+  ],
+  "gtaProzent": 25,
   "startProzent": 22,
   "rank": {
    "platz": 3,
