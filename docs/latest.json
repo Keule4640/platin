@@ -1,32 +1,20 @@
 {
- "at": "2026-12-04T19:17:45.482Z",
- "fresh": [
-  {
-   "game": "Grand Theft Auto VI",
-   "name": "Der letzte Biker",
-   "type": "bronze"
-  }
- ],
+ "at": "2026-12-05T13:14:18.766Z",
+ "fresh": [],
  "rank": {
   "platz": 3,
-  "von": 15,
+  "von": 16,
   "events": []
  },
  "summary": {
-  "tag": "2026-12-04",
-  "anzahl": 1,
-  "trophaeen": [
-   {
-    "game": "Grand Theft Auto VI",
-    "name": "Der letzte Biker",
-    "type": "bronze"
-   }
-  ],
+  "tag": "2026-12-05",
+  "anzahl": 0,
+  "trophaeen": [],
   "gtaProzent": 30,
-  "startProzent": 28,
+  "startProzent": 30,
   "rank": {
    "platz": 3,
-   "von": 15,
+   "von": 16,
    "events": []
   }
  }
