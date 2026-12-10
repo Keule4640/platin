@@ -1,21 +1,25 @@
 {
- "at": "2026-12-09T22:23:12.394Z",
+ "at": "2026-12-10T21:29:05.569Z",
  "fresh": [],
  "rank": {
-  "platz": 3,
+  "platz": 4,
   "von": 16,
-  "events": []
+  "events": [
+   "ueberholt_dich"
+  ]
  },
  "summary": {
-  "tag": "2026-12-09",
+  "tag": "2026-12-10",
   "anzahl": 0,
   "trophaeen": [],
   "gtaProzent": 30,
   "startProzent": 30,
   "rank": {
-   "platz": 3,
+   "platz": 4,
    "von": 16,
-   "events": []
+   "events": [
+    "ueberholt_dich"
+   ]
   }
  }
 }
